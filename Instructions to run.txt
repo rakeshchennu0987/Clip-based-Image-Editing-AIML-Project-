@@ -1,0 +1,13 @@
+-- drive link for model: https://drive.google.com/drive/folders/1wSDN05TKQEhDWBhpx6j1Wem-1Dtmra2m?usp=sharing
+
+To run model_demo:
+- download the models from the drive and paste all 4 of them in test_models/pacs/
+- pip install -r requirements.txt
+- python3 model_demo.py
+- go to the local server address as specified in the terminal
+
+
+To run PromptFusion_demo:
+- pip install -r requirements.txt
+- python3 PromptFusion_demo.py
+- go to the local server address as specified in the terminal
